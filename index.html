@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#260b20">
+  <title>For My Joe ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="hearts" id="hearts"></div>
+
+  <!-- Background Music -->
+  <audio id="music" loop>
+    <source src="music/romantic.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Opening Screen -->
+  <section class="screen opening" id="opening">
+    <div class="stars">✦　✧　✦　✧　✦</div>
+    <p class="small-heading">A LITTLE SURPRISE MADE WITH LOVE</p>
+    <h1>Hey, My Beautiful <span>Joe ❤️</span></h1>
+    <p class="intro">
+      I have something special for you...
+      <br>Something made only for you.
+    </p>
+    <button class="main-btn" onclick="startSurprise()">
+      Open Your Surprise 💌
+    </button>
+    <p class="telugu">నీ కోసం నా హృదయం నుంచి ఒక చిన్న బహుమతి...</p>
+  </section>
+
+  <!-- Birthday Screen -->
+  <section class="screen hidden" id="birthday">
+    <p class="small-heading">TODAY IS ALL ABOUT YOU</p>
+    <div class="big-heart">❤️</div>
+    <h1>Happy Birthday</h1>
+    <h2>Aruna Jothi</h2>
+    <p class="telugu">పుట్టినరోజు శుభాకాంక్షలు నా జో ❤️</p>
+    <p class="intro">
+      The world became more beautiful
+      on the day you were born.
+    </p>
+    <button class="main-btn" onclick="showSection('letter')">
+      A Letter For You 💌
+    </button>
+  </section>
+
+  <!-- Love Letter -->
+  <section class="screen hidden" id="letter">
+    <p class="small-heading">WORDS FROM MY HEART</p>
+    <h1>My Dearest Joe 💗</h1>
+    <div class="letter-card">
+      <p>
+        I may not always find the perfect words to express my love,
+        but I want you to know how special you are to me.
+      </p>
+      <p>
+        నీ నవ్వు నాకు ఎంతో ప్రత్యేకం.
+        నీ సంతోషమే నా సంతోషం.
+        నీ జీవితంలో ప్రతి రోజు ఆనందంతో నిండిపోవాలని కోరుకుంటున్నాను.
+      </p>
+      <p>
+        I don't just wish to celebrate your birthday.
+        I wish to see you happy, successful and smiling
+        through every chapter of your life.
+      </p>
+      <p>
+        With all my love,<br>
+        Yours Forever ❤️
+      </p>
+    </div>
+    <button class="main-btn" onclick="showSection('memories')">
+      Our Beautiful Memories 📸
+    </button>
+  </section>
+
+  <!-- Photo Gallery -->
+  <section class="screen hidden" id="memories">
+    <p class="small-heading">A COLLECTION OF LITTLE MOMENTS</p>
+    <h1>Our Memories 📸</h1>
+    <p class="intro">Every picture has a story of its own.</p>
+
+    
+<div class="gallery">
+
+  <figure>
+    <img src="images/photo2.jpg.jpeg" alt="Joe">
+    <figcaption>My beautiful Joe ❤️</figcaption>
+  </figure>
+
+  <figure>
+    <img src="images/photo9.jpg.jpeg" alt="Joe">
+    <figcaption>My favourite smile 💗</figcaption>
+  </figure>
+
+  <figure>
+    <img src="images/photo1.jpg.jpeg" alt="Joe">
+    <figcaption>My happiness 🥰</figcaption>
+  </figure>
+
+  <figure>
+    <img src="images/photo3.jpg.jpeg" alt="Joe">
+    <figcaption>My beautiful world 🌸</figcaption>
+  </figure>
+
+  <figure>
+    <img src="images/photo5.jpg.jpeg" alt="Joe">
+    <figcaption>Forever special ❤️</figcaption>
+  </figure>
+
+  <figure>
+    <img src="images/photo6.jpg.jpeg" alt="Our memory">
+    <figcaption>Our little world 💕</figcaption>
+  </figure>
+
+  <figure>
+    <img src="images/photo8.jpg.jpeg" alt="Our memory">
+    <figcaption>Beautiful moments ✨</figcaption>
+  </figure>
+
+  <figure>
+    <img src="images/photo7.jpg.jpeg" alt="Our memory">
+    <figcaption>Memories together ❤️</figcaption>
+  </figure>
+
+  <figure>
+    <img src="images/photo4.jpg.jpeg" alt="Our memory">
+    <figcaption>My favourite memories 💗</figcaption>
+  </figure>
+
+  <figure>
+    <img src="images/photo10.jpg.jpeg" alt="Our memory">
+    <figcaption>Always and forever 💞</figcaption>
+  </figure>
+
+</div>
+
+    <button class="main-btn" onclick="showSection('prayers')">
+      My Prayers For You 🙏
+    </button>
+  </section>
+
+  <!-- Devotional Wishes -->
+  <section class="screen hidden" id="prayers">
+    <p class="small-heading">A PRAYER FROM MY HEART</p>
+    <div class="big-heart">🙏</div>
+    <h1>My Prayer For You</h1>
+    <div class="letter-card">
+      <p>
+        May God bless you with endless happiness,
+        good health, peace and success.
+      </p>
+      <p>
+        నీ ప్రతి అడుగులో దేవుడి ఆశీస్సులు ఉండాలి.
+        నీ కలలన్నీ నిజం కావాలి.
+        నీ కళ్లలో ఎప్పుడూ ఆనందమే ఉండాలి.
+      </p>
+      <p>
+        I pray that life gives you every beautiful
+        thing your heart deserves.
+      </p>
+      <p>
+        నువ్వు ఎప్పుడూ నవ్వుతూ, సంతోషంగా ఉండాలి జో.
+        అదే నా హృదయపూర్వకమైన కోరిక. ❤️
+      </p>
+    </div>
+    <button class="main-btn" onclick="showSection('final')">
+      One Last Surprise 🎁
+    </button>
+  </section>
+
+  <!-- Final Surprise -->
+  <section class="screen hidden" id="final">
+    <p class="small-heading">MADE ESPECIALLY FOR YOU</p>
+    <div class="cake">🎂</div>
+    <h1>Happy Birthday, Joe!</h1>
+    <h2>My Forever Favourite Person ❤️</h2>
+    <p class="intro">
+      No matter how many birthdays come and go,
+      you will always be someone special in my heart.
+    </p>
+    <p class="telugu">
+      నువ్వు నా జీవితంలో ఉండటం ఒక అందమైన వరం.
+      ఎప్పుడూ సంతోషంగా ఉండు నా జో. ❤️
+    </p>
+    <div class="final-message">
+      With endless love and prayers,<br>
+      Always yours ❤️
+    </div>
+    <button class="main-btn" onclick="celebrate()">
+      Celebrate Again 🎉
+    </button>
+  </section>
+
+  <button class="music-btn" id="musicBtn"
+          onclick="toggleMusic()" aria-label="Toggle music">
+    🎵 Music
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

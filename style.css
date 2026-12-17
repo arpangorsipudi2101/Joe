@@ -1,0 +1,254 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, #692344, transparent 55%),
+    linear-gradient(145deg, #160817, #300d25, #180919);
+  color: #fff5fa;
+  font-family: Georgia, serif;
+  overflow-x: hidden;
+}
+
+.screen {
+  min-height: 100vh;
+  width: 100%;
+  padding: 90px 22px 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  animation: appear 1s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stars {
+  color: #ffd1e4;
+  font-size: 27px;
+  margin-bottom: 35px;
+  animation: sparkle 2s infinite alternate;
+}
+
+@keyframes sparkle {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+.small-heading {
+  color: #ffc0d9;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 28px;
+}
+
+h1 {
+  font-size: clamp(34px, 8vw, 57px);
+  color: #ffe2ef;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  text-shadow: 0 0 25px #ff6da6;
+}
+
+h1 span {
+  display: block;
+  color: #ff9cbd;
+}
+
+h2 {
+  font-size: 27px;
+  color: #ffc1d8;
+  margin: 12px 0 20px;
+}
+
+.intro {
+  max-width: 440px;
+  color: #f7d6e5;
+  font-size: 18px;
+  line-height: 1.9;
+  margin: 20px auto;
+}
+
+.telugu {
+  color: #ffc4db;
+  font-size: 19px;
+  line-height: 2;
+  margin: 22px auto;
+}
+
+.main-btn {
+  margin-top: 28px;
+  padding: 15px 27px;
+  background: linear-gradient(120deg, #ff8db5, #ed4c85);
+  color: white;
+  border: 1px solid #ffc2d8;
+  border-radius: 35px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 25px #f54b8c55;
+  transition: 0.3s;
+}
+
+.main-btn:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 0 35px #ff8bb8;
+}
+
+.big-heart {
+  font-size: 75px;
+  margin: 20px;
+  animation: heartbeat 1.4s infinite;
+}
+
+@keyframes heartbeat {
+  50% { transform: scale(1.18); }
+}
+
+.letter-card {
+  width: min(100%, 540px);
+  padding: 30px 24px;
+  border: 1px solid #f6a3c5;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #5b1d40aa, #32112eaa);
+  box-shadow: 0 10px 35px #00000055;
+}
+
+.letter-card p {
+  font-size: 17px;
+  color: #ffe5f0;
+  line-height: 2;
+  margin-bottom: 20px;
+}
+
+
+.gallery {
+  width: min(100%, 850px);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  margin: 35px auto;
+  padding: 10px;
+}
+
+.gallery figure {
+  background: #fff0f6;
+  padding: 12px 12px 18px;
+  border-radius: 12px;
+  color: #772849;
+  box-shadow: 0 8px 30px #00000055;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.gallery figure:hover {
+  transform: translateY(-7px) scale(1.02);
+  box-shadow: 0 12px 35px #ff80b555;
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  object-position: center;
+  background: #f8e5ed;
+  border-radius: 7px;
+}
+
+.gallery figcaption {
+  font-size: 15px;
+  margin-top: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .gallery {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .gallery img {
+    height: 340px;
+  }
+}
+
+.cake {
+  font-size: 90px;
+  margin: 20px;
+  animation: float 2s ease-in-out infinite;
+}
+
+@keyframes float {
+  50% { transform: translateY(-12px); }
+}
+
+.final-message {
+  color: #ffd2e5;
+  line-height: 2;
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.music-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 18px;
+  border: 1px solid #ffb8d2;
+  background: #631d45;
+  color: white;
+  border-radius: 30px;
+  padding: 12px 18px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.heart-particle {
+  position: fixed;
+  bottom: -30px;
+  color: #ff9cbe;
+  pointer-events: none;
+  animation: rise 7s linear forwards;
+  z-index: 0;
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .screen {
+    padding: 75px 17px 90px;
+  }
+
+  .gallery img {
+    height: 145px;
+  }
+
+  .letter-card {
+    padding: 23px 17px;
+  }
+}

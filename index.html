@@ -1,0 +1,447 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#260b20">
+  <title>For My Joe ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="hearts" id="hearts"></div>
+
+  <!-- Background Music -->
+  <audio id="music" loop>
+    <source src="music/romantic.mp3.mpeg2.mpeg" type="audio/mpeg">
+  </audio>
+
+  <!-- Opening Screen -->
+  <section class="screen opening" id="opening">
+
+    <div class="stars">✦　✧　✦　✧　✦</div>
+
+    <p class="small-heading">A LITTLE SURPRISE MADE WITH LOVE</p>
+
+    <h1>"Happy Birthday My Beautiful Girl" <span>Joe ❤️</span></h1>
+
+    <p class="intro">
+      I have something special for you...
+      <br>Something made only for you.
+    </p>
+
+    <button class="main-btn" onclick="startSurprise()">
+      Open Your Surprise 💌
+    </button>
+
+    <p class="telugu">
+      నీ కోసం నా హృదయం నుంచి ఒక చిన్న బహుమతి...
+    </p>
+
+  </section>
+
+
+  <!-- Birthday Screen -->
+  <section class="screen hidden" id="birthday">
+
+    <p class="small-heading">TODAY IS ALL ABOUT YOU</p>
+
+    <div class="big-heart">❤️</div>
+
+    <h1>Happy Birthday To U My Special One</h1>
+
+    <h2>Aruna Jothi</h2>
+
+    <p class="telugu">పుట్టినరోజు శుభాకాంక్షలు ❤️</p>
+
+    <p class="intro">
+      The world became more beautiful
+      on the day you were Born (DEC 21).
+      Even though it’s your 24th birthday,
+      you’ll always be that same pure little girl to my heart…
+
+      the angel who still looks prettier every single day
+      and owns every soft corner of my soul.
+    </p>
+
+    <button class="main-btn" onclick="showSection('letter')">
+      A Letter For You 💌
+    </button>
+
+  </section>
+
+
+  <!-- Love Letter -->
+  <section class="screen hidden" id="letter">
+
+    <p class="small-heading">WORDS FROM MY HEART</p>
+
+    <h1>My Dearest Joe 💗</h1>
+
+    <div class="letter-card">
+
+      <p>
+        I may not always find the perfect words to express my love,
+        but I want you to know how special you are to me.
+      </p>
+
+      <p>
+        My dearest love,
+
+        On this special day, December 21, the world feels brighter because of you.
+
+        Your smile is the light that guides me through every dark moment,
+
+        And your heart is the home I never want to leave.
+
+        Every second with you feels like a beautiful dream I never want to wake from.
+
+        Thank you for filling my life with endless joy, laughter, and pure love.
+
+        You are not just my lover… you are my everything, my forever.
+
+        May this birthday bring you all the happiness your beautiful soul deserves.
+
+        I promise to stand by you, cherish you, and love you more with every passing year.
+
+        Happy Birthday, my love. You make my world complete.
+      </p>
+
+      <p>
+        I don't just wish to celebrate your birthday.
+        I wish to see you happy, successful and smiling
+        through every chapter of your life.
+      </p>
+
+      <p>
+        With all my love,<br>
+        Yours Forever ❤️
+      </p>
+
+    </div>
+
+    <button class="main-btn" onclick="showSection('memories')">
+      Our Beautiful Memories 📸
+    </button>
+
+  </section>
+
+
+  <!-- Romantic Memory Gallery -->
+  <section class="screen hidden" id="memories">
+
+    <p class="small-heading">A COLLECTION OF LITTLE MOMENTS</p>
+
+    <h1>Our Memories 💌</h1>
+
+    <p class="intro">
+      Every letter holds a beautiful memory.
+      Open them one by one, my love ❤️
+    </p>
+
+    <div class="gallery">
+
+      <!-- Memory 1 -->
+      <figure class="memory-card">
+
+        <button class="memory-envelope" onclick="openMemory(this)">
+          <span class="envelope-icon">💌</span>
+          <span class="envelope-title">A Special Memory</span>
+          <span class="envelope-hint">Tap to open ❤️</span>
+        </button>
+
+        <div class="memory-reveal" hidden>
+          <img src="images/photo2.jpg.jpeg" alt="Joe">
+          <figcaption>
+            That quiet look in your eyes… it still owns every soft corner of my soul...❤️
+          </figcaption>
+        </div>
+
+      </figure>
+
+
+      <!-- Memory 2 -->
+      <figure class="memory-card">
+
+        <button class="memory-envelope" onclick="openMemory(this)">
+          <span class="envelope-icon">💌</span>
+          <span class="envelope-title">A Beautiful Moment</span>
+          <span class="envelope-hint">Tap to open 💗</span>
+        </button>
+
+        <div class="memory-reveal" hidden>
+          <img src="images/photo9.jpg.jpeg" alt="Joe">
+          <figcaption>
+            You sat there looking like every love poem that was ever written came true in one person 💗
+          </figcaption>
+        </div>
+
+      </figure>
+
+
+      <!-- Memory 3 -->
+      <figure class="memory-card">
+
+        <button class="memory-envelope" onclick="openMemory(this)">
+          <span class="envelope-icon">💌</span>
+          <span class="envelope-title">A Divine Memory</span>
+          <span class="envelope-hint">Tap to open 🥰</span>
+        </button>
+
+        <div class="memory-reveal" hidden>
+          <img src="images/photo1.jpg.jpeg" alt="Joe">
+          <figcaption>
+            In the presence of the divine, you still looked like the purest prayer my heart ever whispered 🥰
+          </figcaption>
+        </div>
+
+      </figure>
+
+
+      <!-- Memory 4 -->
+      <figure class="memory-card">
+
+        <button class="memory-envelope" onclick="openMemory(this)">
+          <span class="envelope-icon">💌</span>
+          <span class="envelope-title">Your Beautiful Smile</span>
+          <span class="envelope-hint">Tap to open 🌸</span>
+        </button>
+
+        <div class="memory-reveal" hidden>
+          <img src="images/photo3.jpg.jpeg" alt="Joe">
+          <figcaption>
+            Your smile in this moment could light up the darkest night of my life 🌸
+          </figcaption>
+        </div>
+
+      </figure>
+
+
+      <!-- Memory 5 -->
+      <figure class="memory-card">
+
+        <button class="memory-envelope" onclick="openMemory(this)">
+          <span class="envelope-icon">💌</span>
+          <span class="envelope-title">My Favourite Person</span>
+          <span class="envelope-hint">Tap to open ❤️</span>
+        </button>
+
+        <div class="memory-reveal" hidden>
+          <img src="images/photo5.jpg.jpeg" alt="Joe">
+          <figcaption>
+            You looked like discipline and strength in that uniform… yet the way you stood next to me still felt like pure softness and home ❤️
+          </figcaption>
+        </div>
+
+      </figure>
+
+
+      <!-- Memory 6 -->
+      <figure class="memory-card">
+
+        <button class="memory-envelope" onclick="openMemory(this)">
+          <span class="envelope-icon">💌</span>
+          <span class="envelope-title">A Silent Love Story</span>
+          <span class="envelope-hint">Tap to open 💕</span>
+        </button>
+
+        <div class="memory-reveal" hidden>
+          <img src="images/photo6.jpg.jpeg" alt="Our memory">
+          <figcaption>
+            In a dark theatre full of people, the only world that existed was the quiet weight of your head on my shoulder and the love that kept growing in silence 💕
+          </figcaption>
+        </div>
+
+      </figure>
+
+
+      <!-- Memory 7 -->
+      <figure class="memory-card">
+
+        <button class="memory-envelope" onclick="openMemory(this)">
+          <span class="envelope-icon">💌</span>
+          <span class="envelope-title">A Birthday Memory</span>
+          <span class="envelope-hint">Tap to open ✨</span>
+        </button>
+
+        <div class="memory-reveal" hidden>
+          <img src="images/photo8.jpg.jpeg" alt="Our memory">
+          <figcaption>
+            That day the balloons said “Happy Birthday”… but my heart only said “Thank you for existing.” ✨
+          </figcaption>
+        </div>
+
+      </figure>
+
+
+      <!-- Memory 8 -->
+      <figure class="memory-card">
+
+        <button class="memory-envelope" onclick="openMemory(this)">
+          <span class="envelope-icon">💌</span>
+          <span class="envelope-title">Just You And Me</span>
+          <span class="envelope-hint">Tap to open ❤️</span>
+        </button>
+
+        <div class="memory-reveal" hidden>
+          <img src="images/photo7.jpg.jpeg" alt="Our memory">
+          <figcaption>
+            In a crowded theatre, the only thing I could see was you… and my heart forgot how to beat normally. ❤️
+          </figcaption>
+        </div>
+
+      </figure>
+
+
+      <!-- Memory 9 -->
+      <figure class="memory-card">
+
+        <button class="memory-envelope" onclick="openMemory(this)">
+          <span class="envelope-icon">💌</span>
+          <span class="envelope-title">A Blessed Memory</span>
+          <span class="envelope-hint">Tap to open 💗</span>
+        </button>
+
+        <div class="memory-reveal" hidden>
+          <img src="images/photo4.jpg.jpeg" alt="Our memory">
+          <figcaption>
+            Standing next to you in front of the gods, I realised heaven already chose me once. 💗
+          </figcaption>
+        </div>
+
+      </figure>
+
+
+      <!-- Memory 10 -->
+      <figure class="memory-card">
+
+        <button class="memory-envelope" onclick="openMemory(this)">
+          <span class="envelope-icon">💌</span>
+          <span class="envelope-title">Forever In My Heart</span>
+          <span class="envelope-hint">Tap to open 💞</span>
+        </button>
+
+        <div class="memory-reveal" hidden>
+          <img src="images/photo10.jpg.jpeg" alt="Our memory">
+          <figcaption>
+            Even the ordinary road became beautiful the moment you stood there and smiled at me. 💞
+          </figcaption>
+        </div>
+
+      </figure>
+
+    </div>
+
+    <p class="telugu">
+      Nv Andharilaa kaadhu mummy nv chala different andhuke nv ante istam ante looks kosam kaadhu nenu cheppedhii " character" Ippudu iela vunnav andharni nammuthuu kani okappudu nv veruu ne character veruu nelanti character vunna ammayini ekkada chudaledhuu andhuke nv ante Naku pranam niku ne character and ne behaviour chala andhamgaa vuntayii thelusaa...🥰🥰🤗🤗... ❤️
+    </p>
+
+    <button class="main-btn" onclick="showSection('prayers')">
+      My Prayers For You 🙏
+    </button>
+
+  </section>
+
+
+  <!-- Devotional Wishes -->
+  <section class="screen hidden" id="prayers">
+
+    <p class="small-heading">A PRAYER FROM MY HEART</p>
+
+    <div class="big-heart">🙏</div>
+
+    <h1>My Prayer For You</h1>
+
+    <div class="letter-card">
+
+      <p>
+        May God bless you with endless happiness,
+        good health, peace and success.
+      </p>
+
+      <p>
+        My love,
+
+        On this special day, I close my eyes and pray for you with all my heart.
+
+        May God protect every step you take and keep every shadow away from your path.
+
+        May your heart always find peace, even on the days when the world feels heavy.
+
+        May your dreams come true in ways more beautiful than you ever imagined.
+
+        May you never feel alone, because my love and these silent prayers will always walk beside you.
+
+        May your smile stay soft, your eyes stay bright, and your soul stay free.
+
+        And if life ever tries to break you, may you remember that I am here — praying, waiting, and loving you without end.
+
+        Happy Birthday, my everything.
+
+        You are forever in my prayers.
+      </p>
+
+      <p>
+        I pray that life gives you every beautiful
+        thing your heart deserves.
+      </p>
+
+      <p class="telugu">
+        నువ్వు ఎప్పుడూ నవ్వుతూ, సంతోషంగా ఉండాలి,
+        అదే నా హృదయపూర్వకమైన కోరిక. ❤️
+      </p>
+
+    </div>
+
+    <button class="main-btn" onclick="showSection('final')">
+      One Last Surprise 🎁
+    </button>
+
+  </section>
+
+
+  <!-- Final Surprise -->
+  <section class="screen hidden" id="final">
+
+    <p class="small-heading">MADE ESPECIALLY FOR YOU</p>
+
+    <div class="cake">🎂</div>
+
+    <h1>Wish You Many More Happy Birthday, Joe!</h1>
+
+    <h2>My Forever Favourite Person ❤️</h2>
+
+    <p class="intro">
+      No matter how many birthdays come and go,
+      you will always be someone special in my heart.
+    </p>
+
+    <p class="telugu">
+      Naku thelusu sometimes nv nannu thappuga anukuntunnav ani But Naku Bayam mummy malli ekkada nv ne character ni loose ayyipothavemo . Antha matranaa ne medha nammakam leka kaadhu but ne chuttu vunna vallu medha ledhu vallu valla avasaraniki ninnu Ela ina convince chestaru emo by mistake nv convince ayyipothavemo ani bayam . Nenu Nijamganey cheptunna ninnu pranam ga love chestunna, nammuthunna , ninnu happy ga chusukovali aney try chestunna if incase edho thelisi theliyaka thappu chesi vuntey nannu kshaminchuu anthey vadhalakaa Naku inko chance ivvu ninnu baga chusukuntaa ...🥺🥺 Pls .. nenu nitho Nijamganey vundagalanu nannu nammu pls 🥺 mana iddharam okkatey mummy 🥺 Love you 😘. ❤️
+    </p>
+
+    <div class="final-message">
+      With endless love and prayers,<br>
+      Always yours ❤️
+    </div>
+
+    <button class="main-btn" onclick="celebrate()">
+      Celebrate Again 🎉
+    </button>
+
+  </section>
+
+
+  <!-- Music Button -->
+  <button class="music-btn" id="musicBtn"
+          onclick="toggleMusic()" aria-label="Toggle music">
+    🎵 Music
+  </button>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
